@@ -13,6 +13,12 @@ class LinkedList {
 
 	prepend(value) {
 	}
+
+	get(index) {
+	}
+
+	find(value) {
+	}
 }
 
 module.exports = LinkedList;
